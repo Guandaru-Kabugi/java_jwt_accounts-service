@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: accounts-jwt
+  datasource:
+    url: jdbc:mysql://localhost:3306/accounts_jwt_db
+    username: async
+    password: Alex.,g4376.
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    database: mysql
+    database-platform: org.hibernate.dialect.MySQL8Dialect
+    show-sql: true
+    hibernate:
+      ddl-auto: create-drop
+server:
+  port: 8082
+app:
+  jwt:
+    secret: 9f1e3c4a7b2d8f6c5e0a9d4b3f7e2c1d6a8b0f3e4d7c9a1b5e6f8d2c0a4b3e7
+    expiration: 120000
